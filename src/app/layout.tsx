@@ -33,6 +33,8 @@ export const metadata: Metadata = {
     description: siteData.seo.description,
     type: "website",
     siteName: siteData.fullName,
+    url: siteUrl,
+    locale: "en_IN",
     images: [{ url: "/images/og-image.png", width: 1200, height: 630, alt: siteData.fullName }],
   },
   twitter: {

@@ -35,15 +35,9 @@ export default function StructuredData() {
       "@type": "Product",
       "position": i + 1,
       "name": p.name,
-      "description": p.description,
       "category": p.category,
       "image": `${siteUrl}/images/products/${p.image}.webp`,
-      "brand": { "@type": "Brand", "name": siteData.fullName },
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "url": siteUrl
-      }
+      "url": `${siteUrl}/#products`
     }))
   }
 
